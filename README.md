@@ -23,18 +23,6 @@ This application allows users to start, pause, and reset the timer with accurate
 - Time updates every second dynamically on the screen.
 - Users can control the stopwatch using buttons.
 
-## 📂 How to Run the Project
-
-1. Download or clone the repository
-2. Open the project folder
-3. Open `index.html` in your browser
-4. Click Start to begin timing
-5. Use Pause or Reset as needed
-
-## 📸 Screenshot
-
-(Add a screenshot of your project here)
-
 ## 📌 Future Improvements
 
 - Add Lap time feature
